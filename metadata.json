@@ -1,0 +1,6 @@
+{
+  "name": "Medical Pharmacy Portal",
+  "description": "A professional medical and healthcare platform UI similar to 1mg, featuring pharmacy, lab tests, and doctor consultations.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
